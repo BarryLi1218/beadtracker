@@ -1,7 +1,0 @@
-.mobile-more-menu{display:none}
-@media(max-width:640px){
-  .mobile-more-menu{position:fixed;display:grid;right:9px;bottom:calc(65px + env(safe-area-inset-bottom));z-index:11;background:#fff;border:1px solid #e7ebe4;box-shadow:0 10px 32px rgba(45,69,51,.12);border-radius:12px;padding:5px;min-width:150px}
-  .mobile-more-menu button{display:flex;align-items:center;gap:9px;width:100%;border:0;background:#fff;color:#22342d;text-align:left;padding:10px;border-radius:8px;font-size:10px}
-  .mobile-more-menu button:hover{background:#f1f6f0}
-  .mobile-more-menu button span{width:20px;text-align:center;color:#245744;font-size:15px}
-}
