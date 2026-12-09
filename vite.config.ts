@@ -12,7 +12,7 @@ export default defineConfig({
       manifest: {
         name: '拼豆管家',
         short_name: '拼豆管家',
-        description: '拼豆库存与作品管理',
+        description: '拼豆颜色与瓶装、小袋库存记录',
         start_url: './',
         scope: './',
         display: 'standalone',
